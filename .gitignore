@@ -1,0 +1,175 @@
+# ==========================================
+# Microsoft Visual Studio 2026 / C++
+# ==========================================
+
+# Build directories
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Dd]ebugPublic/
+[Rr]eleasePublic/
+out/
+build/
+
+# Visual Studio generated files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+*.sdf
+*.opensdf
+*.ipch/
+ipch/
+
+# C++ compiled binaries and objects
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.app
+*.so
+*.dylib
+*.a
+*.class
+
+# Visual Studio generated build files
+*.tlog/
+*.lastbuildstate
+*.recipe
+*.log
+*.cache
+*.tmp
+*.ilk
+*.sbr
+*.bsc
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+.ninja_deps
+.ninja_log
+build.ninja
+
+# ==========================================
+# Python
+# ==========================================
+
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Distribution and packaging
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+test-results/
+
+# Type checking and linting
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python IDEs
+.idea/
+.spyproject/
+.ropeproject/
+
+# Python application logs
+*.log
+
+# ==========================================
+# Editors and operating systems
+# ==========================================
+
+# Visual Studio Code
+.vscode/
+
+# Vim
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# Secrets and local configuration
+# ==========================================
+
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.bak
+*.orig
+*.old
+*.temp
+*.temp.*
+*.swp
+*.swo
+
+private/
