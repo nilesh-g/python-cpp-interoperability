@@ -136,7 +136,7 @@ NOTE: Python and C++ execute as their respective languages; Pybind11 provides th
 - py::class_ registers instance members, static methods & inheritance relationships
 - After exposure, Python can create an C++ class object, call registered methods, and access exposed properties
 
-## Data Conversion
+## Python-C++ Data Conversion
 - Common conversions: int → int, std::string → str, std::vector → list with STL conversion support
 - Some conversions copy data; large structures require careful memory and performance consideration
 
