@@ -2,7 +2,7 @@
 Connecting Python and C++ applications
 
 ## Video Tutorial
-- 
+- https://youtu.be/vcGF90aX2ro
 
 ## Agenda
 - Python C++ interoperability
